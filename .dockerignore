@@ -1,0 +1,64 @@
+# .dockerignore - ビルド時間短縮のため不要ファイルを除外
+
+# Git関連
+.git
+.gitignore
+.gitattributes
+
+# ドキュメント
+docs/
+README*.md
+*.md
+
+# Python関連
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+
+# IDE関連
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# テスト関連
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# OS関連
+.DS_Store
+Thumbs.db
+
+# Docker関連
+Dockerfile*
+docker-compose*.yml
+.dockerignore
+
+# ログファイル
+*.log
+
+# 一時ファイル
+tmp/
+temp/
+*.tmp
+
+# データファイル（開発時）
+data/
+*.csv
+*.json
+*.parquet
+
+# NodeJS関連（もしあれば）
+node_modules/
+npm-debug.log*
